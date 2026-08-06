@@ -1,0 +1,65 @@
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Variables y secretos
+.env
+.env.*
+!.env.example
+apps/api/.env
+apps/web/.env.local
+
+# PHP / Laravel
+apps/api/vendor/
+apps/api/storage/*.key
+apps/api/storage/framework/cache/data/*
+apps/api/storage/framework/sessions/*
+apps/api/storage/framework/views/*
+apps/api/storage/logs/*
+
+# Node / Vite
+node_modules/
+apps/web/node_modules/
+apps/web/dist/
+apps/web/.vite/
+
+# Tauri / Capacitor (se habilitarán más adelante)
+apps/desktop/src-tauri/target/
+apps/web/android/.gradle/
+apps/web/android/app/build/
+apps/web/ios/App/Pods/
+
+# Bases locales y respaldos pesados
+*.sqlite
+*.sqlite3
+*.bak
+*.zip
+*.tar.gz
+
+# Variables y secretos
+.env
+.env.*
+!.env.example
+apps/api/.env
+
+# Dependencias
+apps/api/vendor/
+apps/web/node_modules/
+
+# Archivos generados
+apps/web/dist/
+apps/api/storage/logs/*
+apps/api/bootstrap/cache/*.php
+
+# Bases anteriores y respaldos
+database/legacy/*.sql
+*.sql
+*.zip
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
